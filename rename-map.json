@@ -1,0 +1,482 @@
+{
+  "globals": {
+    "se": "mergeDefaults",
+    "br": "resolveValue",
+    "Bf": "#setDefaultName",
+    "Az": "gaussianPdf",
+    "_z": "binarySearch",
+    "Fa": "isVignetteUrl",
+    "_C": "truncateString",
+    "WI": "promiseWithTimeout",
+    "HI": "getHighEntropyUA",
+    "kt": "roundNumber",
+    "Au": "sleep",
+    "Zn": "randomSleep",
+    "Ee": "formatError",
+    "$z": "mapReplacer",
+    "$C": "mapToObjectReplacer",
+    "qI": "mapReviver",
+    "RC": "euclideanDistance",
+    "zf": "ellipsis",
+    "ss": "pointDistance",
+    "KI": "angleBetweenPoints",
+    "DC": "rotateLineSegment180",
+    "Rz": "rotateLineAroundCenter",
+    "Dz": "rotateLineByAngle",
+    "ce": "describeElement",
+    "fn": "formatPoint",
+    "bo": "formatRect",
+    "ZI": "clipRectToDocument",
+    "Oz": "clipRectsToDocument",
+    "Lz": "calculateFlingAngle",
+    "XI": "isSiblingOrChild",
+    "YI": "isRelatedElement",
+    "Pz": "distanceToViewport",
+    "Mz": "isElementHidden",
+    "Bz": "ancestorIterator",
+    "JI": "#setDefaultMsg",
+    "QI": "templateMatchCV",
+    "zz": "pyramidScale",
+    "tk": "multiScaleTemplateMatch",
+    "ek": "cropTopThird",
+    "rk": "matchTwoImages",
+    "Uf": "edgeDetect",
+    "r9": "appendImageToDom",
+    "n9": "loadCloseBtnTemplates",
+    "o9": "validateCloseBtnPosition",
+    "s9": "drawImageOnCanvas",
+    "MI": "detectCloseBtnWithTF",
+    "lz": "detectCloseBtnWithCV",
+    "i9": "isPointInCorner",
+    "a9": "getUserAgentModel",
+    "ZS": "loadTFModel",
+    "l9": "waitForOpenCV",
+    "cz": "waitForTFModel",
+    "uz": "loadImageFromBase64",
+    "Eu": "isOnSitePage",
+    "mz": "createAgent",
+    "On": "tryCatch",
+    "u9": "getFullHighEntropyUA",
+    "hz": "collectDeviceFingerprint",
+    "p9": "collectBasicFingerprint",
+    "m9": "getWebGPUInfo",
+    "f9": "getWebGLInfo",
+    "fz": "getWebGLVersionInfo",
+    "h9": "getMaxAnisotropy",
+    "d9": "getUnmaskedRendererInfo",
+    "g9": "getWebGL2FunctionStatus",
+    "x9": "collectMatchMediaInfo",
+    "y9": "getShaderPrecision",
+    "gz": "createLogEntry",
+    "xz": "createLogger",
+    "S9": "bootstrap",
+
+    "Dt": "AdConfig",
+    "Lt": "Random",
+    "Gt": "Utils",
+    "H": "DomHelper",
+    "Jn": "ElementHandler",
+    "Fe": "ActionLevel",
+    "yt": "Config",
+    "je": "AdModel",
+    "fe": "Event",
+    "kr": "TrackingEvent",
+    "Qn": "Analytics",
+    "GI": "MediaMuter",
+
+    "ci": "ActionArgs",
+    "Rg": "ScrollIntoViewArgs",
+    "en": "ClickResult",
+    "Da": "AdClickCoords",
+    "FC": "NativeBridge",
+    "Dg": "WaitOptions",
+    "Fg": "ScrollResult",
+    "ui": "UserHabit",
+    "vr": "AgentArgs",
+    "is": "LandingPageArgs",
+    "_u": "BackPageArgs",
+    "Og": "BackToSiteArgs",
+
+    "ve": "BaseAction",
+    "Vf": "WaitableActionArgs",
+    "mi": "WaitableAction",
+    "PC": "ThenAction",
+    "ut": "ActionChain",
+    "sC": "UntilAction",
+    "Ea": "WaitUntilAction",
+    "Ng": "DoUntilAction",
+    "Ff": "ScrollFindAction",
+    "ts": "WaitForUrlChangeAction",
+    "xr": "SuppressAction",
+    "BI": "SleepActionArgs",
+    "Jt": "SleepAction",
+    "Tu": "RepeatAction",
+    "Eg": "ThrowAction",
+    "Ce": "EmitEventAction",
+    "ir": "HibernateAction",
+    "ge": "ThrowExceptionAction",
+    "xt": "NoopAction",
+    "iC": "GuardAction",
+    "lt": "LogAction",
+    "aC": "ScreenshotAction",
+    "Fn": "WaitForConditionAction",
+    "ho": "ClickElementAction",
+    "Iu": "CloseVignetteAction",
+    "cC": "CloseRewardAdAction",
+    "es": "ScrollIntoViewAction",
+    "pc": "GotoUrlAction",
+    "Aa": "BackAction",
+    "go": "RandomSwipeAction",
+    "Ag": "ShadowRootRandomSwipe",
+    "uC": "RandomClickAction",
+    "Of": "CloseAnchorAction",
+    "pC": "CloseAnchorShadowRoot",
+    "ku": "CookiePolicyAction",
+    "Nu": "CallFunctionAction",
+    "Eo": "FindElementsAction",
+    "_a": "FindInShadowRootAction",
+    "ai": "FindAllOfAction",
+    "Mg": "ClickAdIframeAction",
+    "Bg": "ClickPlainAdAction",
+    "Gf": "ClickShadowRootAdAction",
+    "dC": "ClickSearchAdIframeAction",
+    "gC": "ClickPlainSearchAdAction",
+
+    "_o": "ErrorCollection",
+    "pi": "SuppressedException",
+    "He": "OutSiteJumpException",
+    "as": "InSiteJumpException",
+    "$o": "ClickCancelException",
+    "Lg": "ExceptionArgs",
+    "wo": "BaseException",
+    "OC": "TimeoutExceptionArgs",
+    "Cn": "TimeoutException",
+    "fc": "CoveredByVignetteException",
+    "LC": "NoSuchElementExceptionArgs",
+    "rn": "NoSuchElementException",
+    "Pn": "VignetteCloseException",
+    "Rs": "RewardCloseException",
+    "Pg": "WaitingException",
+    "hc": "GuardException",
+    "$u": "TerminateException",
+    "dc": "SearchClickFailException",
+
+    "tn": "BaseAgent",
+    "Pf": "LandingPageAgent",
+    "mC": "BackToSiteAgent",
+    "fC": "BackPageAgent",
+    "hC": "ErrorPageAgent",
+    "li": "SearchBaseAgent",
+    "xC": "SearchLandingPageAgent",
+    "_g": "SearchAfdAgent",
+    "yC": "WebAdSenseAgent",
+    "bC": "WebTaboolaAgent",
+    "wC": "TestAgent",
+    "$a": "ContainerStatus",
+    "CC": "ShadowRootBaseAgent",
+    "vC": "WebMgidAgent",
+
+    "TC": "LogCollector",
+    "IC": "BaseLogger",
+    "zI": "SilentLogger",
+    "VI": "ActiveLogger",
+
+    "Fz": "NativeBridge_instance",
+    "pe": "nativeBridge",
+    "jI": "environment",
+    "PI": "templatesLoaded",
+    "az": "imageIdPrefix",
+    "pz": "agentRegistry",
+    "dz": "logLevels",
+    "SC": "logCollectorInstance",
+    "Lf": "intervalTimerId",
+    "Df": "tfModel",
+    "yz": "configString",
+    "mc": "parsedConfig",
+    "_": "logger",
+    "We": "currentAgent",
+    "w9": "versionInfo",
+    "b9": "addBackCallbackRef",
+    "C9": "tfModelPath"
+  },
+
+  "NativeBridge.touch": {
+    "r": "x",
+    "t": "y"
+  },
+  "NativeBridge.fling": {
+    "r": "startX",
+    "t": "startY",
+    "e": "endX",
+    "n": "endY",
+    "o": "duration"
+  },
+
+  "Random.random": {
+    "r": "min",
+    "t": "max"
+  },
+  "Random.gauss_random": {
+    "r": "mean",
+    "t": "sigma"
+  },
+  "Random.sigma_distribution_rand": {
+    "r": "sigma",
+    "t": "max",
+    "e": "values",
+    "n": "weights"
+  },
+  "Random.choices": {
+    "r": "population",
+    "t": "k",
+    "e": "options",
+    "n": "weights",
+    "o": "cumWeight"
+  },
+  "Random.randomBezierMiddlePoint": {
+    "r": "start",
+    "t": "end"
+  },
+  "Random.randomSplineBezierPoints": {
+    "r": "start",
+    "t": "end",
+    "e": "count"
+  },
+
+  "BaseAgent.constructor": {
+    "t": "configString",
+    "e": "args"
+  },
+  "BaseAgent.parseSetting": {
+    "t": "configString",
+    "e": "setting",
+    "o": "page",
+    "s": "pageIndex",
+    "i": "adsArray"
+  },
+  "BaseAgent.exe": {
+    "t": "timeCost",
+    "e": "event"
+  },
+  "BaseAgent.find_page_ads_action": {
+    "t": "pageView",
+    "e": "waitTime",
+    "n": "timeout",
+    "o": "specificAd",
+    "s": "actionName",
+    "i": "findAllOfAction",
+    "a": "getAdName",
+    "l": "foundAdNames",
+    "c": "prefix",
+    "u": "events",
+    "p": "locator",
+    "m": "elements"
+  },
+  "BaseAgent.view_page_action": {
+    "t": "pageView",
+    "e": "adAction",
+    "n": "floatingAds",
+    "o": "ad"
+  },
+  "BaseAgent.handleUnexpectedVignette": {
+    "t": "pageView",
+    "e": "checkImpression",
+    "n": "tryClick",
+    "o": "originalUrl",
+    "s": "foundAd",
+    "i": "closeAndBack"
+  },
+  "BaseAgent.randomInSiteJump": {
+    "t": "pageView",
+    "e": "actionName",
+    "n": "findResult",
+    "o": "elements",
+    "s": "triggerElement",
+    "i": "isTrigger",
+    "a": "clickTarget"
+  },
+  "BaseAgent.click_ad_action": {
+    "t": "ad",
+    "e": "pageView",
+    "n": "actionName",
+    "o": "isInterstitial",
+    "s": "isStatic",
+    "i": "tryFindRefreshAd",
+    "a": "swipeToAd",
+    "l": "doClick",
+    "c": "isIframe",
+    "u": "clickAction",
+    "p": "preActions"
+  },
+  "BaseAgent.should_click_page_ad": {
+    "t": "ad",
+    "e": "adIndex",
+    "n": "ctr",
+    "o": "shouldClick",
+    "s": "pvFactor",
+    "i": "indexFactor",
+    "a": "supplementRate"
+  },
+  "BaseAgent.onDestroy": {
+    "t": "logSeq",
+    "e": "loggers",
+    "n": "fatalLogs",
+    "o": "stage",
+    "s": "interval",
+    "i": "configStr",
+    "a": "stageStr"
+  },
+  "BaseAgent.done": {
+    "t": "stage",
+    "e": "loggers",
+    "n": "fatalReason",
+    "o": "hasFatal",
+    "s": "webviewId"
+  },
+
+  "LandingPageAgent.constructor": {
+    "e": "configString",
+    "n": "args",
+    "o": "isFirstTime"
+  },
+  "LandingPageAgent.genChain": {
+    "e": "currentTimes",
+    "n": "actions"
+  },
+  "LandingPageAgent.middleActions": {
+    "e": "maxTimes",
+    "n": "currentTimes"
+  },
+  "LandingPageAgent.tailActions": {
+    "e": "maxTimes",
+    "n": "currentTimes",
+    "o": "actions"
+  },
+  "LandingPageAgent.genAdPvCount": {
+    "e": "pvRange",
+    "n": "remainingWeight",
+    "o": "weights",
+    "s": "picked"
+  },
+
+  "SearchBaseAgent.click_ad_action": {
+    "t": "ad",
+    "e": "pageView",
+    "n": "actionName",
+    "o": "isFeed",
+    "s": "isWithoutIframe"
+  },
+
+  "CookiePolicyAction.call": {
+    "o": "random10Pct",
+    "s": "consentXpath",
+    "i": "buttons",
+    "a": "button",
+    "l": "clickResult",
+    "c": "isClosed"
+  },
+  "CookiePolicyAction.closeLandingPageCookiePolicy": {
+    "e": "xpaths",
+    "n": "combinedXpath",
+    "o": "elements",
+    "s": "clickableBtn",
+    "i": "clickResult",
+    "a": "isClosed",
+    "l": "remaining"
+  },
+
+  "RandomSwipeAction.constructor": {
+    "e": "userHabit",
+    "n": "maxWait",
+    "o": "swipeLevel",
+    "s": "contentType",
+    "i": "preActions"
+  },
+  "RandomSwipeAction.until": {
+    "e": "pageHeight",
+    "n": "viewport",
+    "o": "maxScreens",
+    "s": "shouldScroll",
+    "i": "resolve",
+    "a": "reject",
+    "l": "scrollDistance",
+    "c": "scrollResult"
+  },
+  "RandomSwipeAction.initScrollTimes": {
+    "e": "maxScrolls",
+    "n": "sigma"
+  },
+
+  "CloseVignetteAction.call": {
+    "e": "screenshotData",
+    "n": "closeBtnPoint"
+  },
+
+  "FindElementsAction.until": {
+    "e": "exception"
+  },
+
+  "createAgent": {
+    "r": "agentTypeName",
+    "t": "configString",
+    "e": "args",
+    "n": "setting",
+    "o": "isRecovery",
+    "s": "isSearchOffer",
+    "i": "currentUrl",
+    "a": "isOnSite",
+    "l": "isUnexpected",
+    "c": "AgentClass"
+  },
+
+  "bootstrap": {
+    "r": "logClickEvent",
+    "t": "logEnvironment",
+    "e": "sendTestRequest"
+  },
+
+  "collectBasicFingerprint": {
+    "r": "performance",
+    "t": "connection"
+  },
+
+  "LogCollector.push": {
+    "t": "level",
+    "e": "args",
+    "n": "logEntry",
+    "o": "copy"
+  },
+
+  "ContainerStatus.calculate": {
+    "t": "ad",
+    "e": "elements",
+    "n": "element",
+    "o": "parseFloat_helper",
+    "s": "container",
+    "i": "status",
+    "a": "padding",
+    "l": "height"
+  },
+
+  "ShadowRootRandomSwipe.constructor": {
+    "e": "userHabit",
+    "n": "maxWait",
+    "o": "swipeLevel",
+    "s": "contentType",
+    "i": "preActions",
+    "a": "ad",
+    "l": "boxHeight",
+    "c": "options"
+  },
+
+  "CloseAnchorAction.call": {
+    "e": "hasAnchorAd",
+    "n": "anchorInsElement",
+    "i": "anchorHeight",
+    "a": "viewportHeight",
+    "l": "closePoint",
+    "c": "isClosed",
+    "o": "secondClosePoint",
+    "s": "secondIsClosed"
+  }
+}
